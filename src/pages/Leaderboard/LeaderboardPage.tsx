@@ -2,7 +2,6 @@ import { useMemo } from 'react';
 import { Trophy, TrendingUp } from 'lucide-react';
 import { Card } from '@/components/ui/Card';
 import { Avatar } from '@/components/ui/Avatar';
-import { Badge } from '@/components/ui/Badge';
 import { useAsyncData } from '@/hooks/useLiveQuery';
 import * as pointService from '@/services/pointService';
 import { getAllYuvaks } from '@/services/yuvakService';
